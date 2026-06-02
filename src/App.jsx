@@ -2,6 +2,7 @@ import { Routes, Route, useNavigate, NavLink } from 'react-router-dom'
 import Home from './pages/Home'
 import Ranking from './pages/Ranking'
 import MiLista from './pages/MiLista'
+import Newsletter from './pages/Newsletter'
 import DetalleCafeteria from './pages/DetalleCafeteria'
 import BrewLogo from './components/BrewLogo'
 import { useFavoritos } from './context/FavoritosContext'
@@ -29,6 +30,9 @@ function Nav() {
             Mi lista
             {favs.length > 0 && <span className="nav-count">{favs.length}</span>}
           </NavLink>
+          <NavLink to="/newsletter" className={({ isActive }) => isActive ? 'active' : ''}>
+            Newsletter
+          </NavLink>
         </div>
 
         <div className="nav-right">
@@ -45,9 +49,10 @@ export default function App() {
       <Nav />
       <main>
         <Routes>
-          <Route path="/"             element={<Home />} />
-          <Route path="/ranking"      element={<Ranking />} />
-          <Route path="/mi-lista"     element={<MiLista />} />
+          <Route path="/"              element={<Home />} />
+          <Route path="/ranking"       element={<Ranking />} />
+          <Route path="/mi-lista"      element={<MiLista />} />
+          <Route path="/newsletter"    element={<Newsletter />} />
           <Route path="/cafeteria/:id" element={<DetalleCafeteria />} />
         </Routes>
       </main>
