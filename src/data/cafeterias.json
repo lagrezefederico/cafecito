@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Lattente Espresso Bar",
+    "hood": "Palermo",
+    "description": "El espresso más consistente de Palermo. Tuestan su propio café y tienen una carta de origen único que cambia con las cosechas.",
+    "descriptor": "Especialidad · Tostado propio",
+    "price": "$$$",
+    "photos": [
+      "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 9.2,
+    "scores": { "coffee": 9.5, "ambient": 9.0, "price": 4.5, "wifi": 6.0 },
+    "reviews": [
+      { "author": "Maru G.", "initial": "M", "date": "Hace 2 días", "stars": 5, "text": "El mejor flat white de Buenos Aires, sin dudas. Ambiente increíble.", "tag": "habitual" },
+      { "author": "Tomás R.", "initial": "T", "date": "Hace 1 semana", "stars": 4, "text": "Hermoso lugar pero bastante caro para tomar un café solo.", "tag": "primera vez" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Café Registrado",
+    "hood": "Villa Crespo",
+    "description": "Referente del café de especialidad porteño. Baristas que explican cada taza con pasión real.",
+    "descriptor": "Filtrado · Colectivo",
+    "price": "$$",
+    "photos": [
+      "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1472377723522-4768db9c41ce?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 8.8,
+    "scores": { "coffee": 9.0, "ambient": 8.0, "price": 7.0, "wifi": 9.0 },
+    "reviews": [
+      { "author": "Sol V.", "initial": "S", "date": "Hace 3 días", "stars": 5, "text": "El cold brew es una experiencia. Además el wifi es rapidísimo, ideal para trabajar.", "tag": "trabajo remoto" },
+      { "author": "Lucas P.", "initial": "L", "date": "Hace 2 semanas", "stars": 4, "text": "Me enseñaron la diferencia entre un espresso y un lungo. Lugar muy didáctico.", "tag": "primera vez" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "El Federal",
+    "hood": "San Telmo",
+    "description": "Un clásico porteño desde 1993. Mesas de mármol, diarios viejos y el mejor submarino de la ciudad.",
+    "descriptor": "Clásico · Desde 1993",
+    "price": "$",
+    "photos": [
+      "https://images.unsplash.com/photo-1445116572660-7c2b62e2e7b7?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1514432323234-13768bdd0e0a?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 8.4,
+    "scores": { "coffee": 8.0, "ambient": 9.5, "price": 9.0, "wifi": 2.0 },
+    "reviews": [
+      { "author": "Ana M.", "initial": "A", "date": "Hace 5 días", "stars": 5, "text": "Ir a El Federal es como viajar en el tiempo. El submarino es legendario.", "tag": "domingo" },
+      { "author": "Nico B.", "initial": "N", "date": "Hace 3 semanas", "stars": 4, "text": "Ambiente hermoso pero no esperes wifi ni enchufes.", "tag": "turista" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ninina Bakery",
+    "hood": "Palermo",
+    "description": "La combinación perfecta: café de especialidad y pastelería artesanal. El croissant de manteca es imperdible.",
+    "descriptor": "Panadería · Especialidad",
+    "price": "$$$",
+    "photos": [
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 8.6,
+    "scores": { "coffee": 8.5, "ambient": 9.0, "price": 5.0, "wifi": 7.5 },
+    "reviews": [
+      { "author": "Caro F.", "initial": "C", "date": "Ayer", "stars": 5, "text": "Los sábados hay fila para entrar pero vale cada minuto de espera.", "tag": "fin de semana" },
+      { "author": "Fer D.", "initial": "F", "date": "Hace 1 semana", "stars": 4, "text": "Pedí el flat white con el croissant. Perfecto para una mañana de domingo.", "tag": "brunch" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Cuervo Café",
+    "hood": "Chacarita",
+    "description": "El espíritu indie de Chacarita en cada taza. Música en vivo los viernes y sábados, siempre.",
+    "descriptor": "Indie · Música en vivo",
+    "price": "$$",
+    "photos": [
+      "https://images.unsplash.com/photo-1495474472930-4cfa53d3e905?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 8.1,
+    "scores": { "coffee": 8.0, "ambient": 9.0, "price": 7.5, "wifi": 7.0 },
+    "reviews": [
+      { "author": "Juli O.", "initial": "J", "date": "Hace 4 días", "stars": 5, "text": "El mejor ambiente para leer o escribir. Música perfecta, nunca muy alta.", "tag": "trabajo remoto" },
+      { "author": "Rami S.", "initial": "R", "date": "Hace 2 semanas", "stars": 4, "text": "Descubrí este lugar por casualidad y me enamoré. Muy auténtico.", "tag": "primera vez" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Taza de Café",
+    "hood": "Recoleta",
+    "description": "Café clásico de barrio en plena Recoleta. Sin pretensiones, sin Instagram, con mucho sabor.",
+    "descriptor": "Clásico · Barrio",
+    "price": "$",
+    "photos": [
+      "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop&auto=format&q=80&sat=-30",
+      "https://images.unsplash.com/photo-1514432323234-13768bdd0e0a?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 7.6,
+    "scores": { "coffee": 7.5, "ambient": 6.5, "price": 9.5, "wifi": 4.0 },
+    "reviews": [
+      { "author": "Horacio M.", "initial": "H", "date": "Hace 1 semana", "stars": 4, "text": "El café con leche más honesto de Recoleta. Sin vueltas y muy rico.", "tag": "habitual" },
+      { "author": "Bety R.", "initial": "B", "date": "Hace 1 mes", "stars": 4, "text": "Lugar de barrio de toda la vida. La medialuna es de panadería real.", "tag": "habitante del barrio" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Padre Coffee",
+    "hood": "Colegiales",
+    "description": "Especialidad third-wave con precios accesibles. Los métodos de filtrado son su punto más fuerte.",
+    "descriptor": "Filtrado · Third wave",
+    "price": "$$",
+    "photos": [
+      "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=800&h=600&fit=crop&q=80&hue=20",
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 9.0,
+    "scores": { "coffee": 9.5, "ambient": 8.5, "price": 7.5, "wifi": 9.0 },
+    "reviews": [
+      { "author": "Pablo N.", "initial": "P", "date": "Hace 2 días", "stars": 5, "text": "El V60 de Etiopía que toman es increíble. Baristas muy capacitados.", "tag": "geek del café" },
+      { "author": "Vale H.", "initial": "V", "date": "Hace 1 semana", "stars": 5, "text": "Muy recomendable si querés salir del espresso de siempre.", "tag": "primera vez" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Espresso Lab",
+    "hood": "Villa Crespo",
+    "description": "Lab de café experimental. Cada mes cambian el menú según la cosecha de temporada. El más caro, el mejor.",
+    "descriptor": "Laboratorio · Experimental",
+    "price": "$$$$",
+    "photos": [
+      "https://images.unsplash.com/photo-1495474472930-4cfa53d3e905?w=800&h=600&fit=crop&q=80&sat=20",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&h=600&fit=crop&q=80"
+    ],
+    "overall": 9.4,
+    "scores": { "coffee": 10.0, "ambient": 8.5, "price": 3.0, "wifi": 6.0 },
+    "reviews": [
+      { "author": "Gabi L.", "initial": "G", "date": "Hace 3 días", "stars": 5, "text": "El más caro pero el mejor café que tomé en mi vida. Una experiencia única.", "tag": "ocasión especial" },
+      { "author": "Mateo C.", "initial": "M", "date": "Hace 1 semana", "stars": 5, "text": "El aeropress de proceso anaeróbico es de otro mundo. Vale cada peso.", "tag": "geek del café" }
+    ]
+  }
+]

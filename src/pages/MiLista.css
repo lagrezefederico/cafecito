@@ -1,0 +1,190 @@
+.milista {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 40px 60px;
+}
+
+/* ── Empty state ── */
+.milista--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 65px);
+}
+
+.milista__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  max-width: 480px;
+}
+
+.milista__empty-num {
+  font-family: var(--font-mono);
+  font-size: 120px;
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--border);
+  line-height: 1;
+  letter-spacing: -6px;
+}
+
+.milista__empty-title {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+  letter-spacing: -0.5px;
+}
+.milista__empty-title em { font-style: italic; color: var(--accent); }
+
+.milista__empty-body {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-2);
+  max-width: 380px;
+}
+
+.milista__heart-hint {
+  color: var(--accent);
+  font-size: 17px;
+}
+
+.milista__empty-actions { display: flex; gap: 10px; margin-top: 8px; }
+
+.milista__empty-btn {
+  padding: 12px 24px;
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+.milista__empty-btn:hover { opacity: 0.85; }
+
+.milista__empty-btn--ghost {
+  background: transparent;
+  color: var(--ink-2);
+  border: 1px solid var(--border);
+}
+.milista__empty-btn--ghost:hover { background: var(--surface); opacity: 1; }
+
+/* ── With content ── */
+.milista__framing {
+  display: flex;
+  flex-direction: column;
+  padding: 56px 0 48px;
+  border-bottom: 1px solid var(--border);
+}
+
+.milista__kicker {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+.milista__header-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.milista__title {
+  font-family: var(--font-serif);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: var(--ink);
+}
+.milista__title em { font-style: italic; color: var(--accent); }
+
+.milista__lede {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+
+/* ── Grid ── */
+.milista__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px 0;
+}
+
+.milista__grid .card {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+/* ── Share CTA ── */
+.milista__share {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-bottom: 40px;
+}
+
+.milista__share-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin-bottom: 4px;
+}
+
+.milista__share-sub {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted-2);
+}
+
+.milista__share-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 13px 24px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.milista__share-tag {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  background: var(--accent);
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+/* ── Footer ── */
+.milista__footer {
+  padding: 24px 0 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted-2);
+  border-top: 1px solid var(--border);
+}

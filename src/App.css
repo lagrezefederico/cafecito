@@ -1,0 +1,88 @@
+/* ── Nav ── */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 12px 40px;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav-brand      { display: flex; flex-direction: column; }
+.nav-brand-main { font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.1; letter-spacing: -0.3px; }
+.nav-brand-sub  { font-size: 10px; font-family: var(--font-mono); color: var(--muted); letter-spacing: 0.3px; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+}
+
+.nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  transition: color 0.15s, background 0.15s;
+}
+.nav-links a:hover  { color: var(--ink); background: rgba(27,18,11,0.05); }
+.nav-links a.active { color: var(--ink); background: var(--border); }
+
+/* Badge de conteo en Mi lista */
+.nav-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  padding: 0 5px;
+}
+
+.nav-right { flex-shrink: 0; margin-left: auto; }
+
+.nav-beta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted);
+  background: var(--border);
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+}
+
+.nav-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4CAF50;
+  flex-shrink: 0;
+}
